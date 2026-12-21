@@ -84,6 +84,7 @@ In the order you meet them: the rules, preparing the submission, privacy, purcha
 
 - [app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) - Agent skill that scaffolds an editor for framed App Store and Google Play screenshots.
 - [fastlane snapshot](https://docs.fastlane.tools/actions/snapshot/) - Captures localized App Store screenshots across devices with UI tests.
+- [IAP Screenshot Check](https://iapscreenshot.com/) - Checks the dimensions, format and transparency of in-app purchase review screenshots in the browser.
 
 ### Commercial services
 
