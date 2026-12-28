@@ -99,6 +99,7 @@ In the order you meet them: the rules, preparing the submission, privacy, purcha
 
 ## Guides and articles
 
+- [App Review Rescue rejection library](https://mpacarroll.github.io/app-review-rescue-site/library/) - Plain-words explainers of commonly cited App Store guidelines and Google Play policies, with causes and next steps.
 - [App stores best practices](https://docs.expo.dev/distribution/app-stores/) - Expo's notes on store assets, permissions text, sign-in and review details for Expo apps.
 - [Build and release an iOS app](https://docs.flutter.dev/deployment/ios) - Flutter's walkthrough from app record to build upload and review submission.
 - [Explore App Tracking Transparency](https://developer.apple.com/videos/play/wwdc2022/10166/) - WWDC22 session on what counts as tracking and when the ATT prompt is needed.
