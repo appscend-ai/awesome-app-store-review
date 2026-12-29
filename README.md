@@ -84,6 +84,7 @@ In the order you meet them: the rules, preparing the submission, privacy, purcha
 
 - [app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) - Agent skill that scaffolds an editor for framed App Store and Google Play screenshots.
 - [fastlane snapshot](https://docs.fastlane.tools/actions/snapshot/) - Captures localized App Store screenshots across devices with UI tests.
+- [TE2SR Screenshot Checker](https://te2sr.com/tools/play-store-screenshot-checker) - Free web check of screenshot pixel sizes and PNG alpha channels before upload.
 
 ### Commercial services
 
